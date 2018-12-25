@@ -1,3 +1,8 @@
+### Markdown Image
+
+```md
+ ![](image.png) 
+```
 
 ### Create a project in groovy test	
 ```groovy
