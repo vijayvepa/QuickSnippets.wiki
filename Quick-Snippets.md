@@ -1,3 +1,10 @@
+### MySQL Run Script
+
+```sh
+mysql -u root  < ./mysqlsetup.sql -p 
+```
+Reference: https://stackoverflow.com/questions/8940230/how-to-run-sql-script-in-mysql
+
 ### Markdown Image
 
 ```md
