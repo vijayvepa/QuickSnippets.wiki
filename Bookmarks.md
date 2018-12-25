@@ -1,3 +1,10 @@
+### NodeJS Http Client
+- Chai Assertion: https://www.chaijs.com/guide/styles/#expect
+- Mocha Introduction: https://blog.khophi.co/mocha-chai-chai-http-test-express-api-auth-endpoints/
+- Accessing headers: https://stackoverflow.com/questions/39234359/access-to-headers-in-request-promise-get-response
+
+
+
 ### Triggering Teamcity Build
 
 - https://teamcity-support.jetbrains.com/hc/en-us/community/posts/206166369-Triggering-a-build-using-REST-API-and-parameters
