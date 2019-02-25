@@ -1,9 +1,9 @@
 ### Docker Gradle
-Sample: https://github.com/arun-gupta/docker-java-sample
-Docker Gradle Plugin: https://bmuschko.github.io/gradle-docker-plugin/
-Docker Spring Boot: https://bmuschko.com/blog/dockerized-spring-boot-app/
-Docker Compose: https://bmuschko.com/blog/gradle-docker-compose/
-Integration Testing using Containers: https://bmuschko.com/blog/docker-integration-testing/
+- Sample: https://github.com/arun-gupta/docker-java-sample
+- Docker Gradle Plugin: https://bmuschko.github.io/gradle-docker-plugin/
+- Docker Spring Boot: https://bmuschko.com/blog/dockerized-spring-boot-app/
+- Docker Compose: https://bmuschko.com/blog/gradle-docker-compose/
+- Integration Testing using Containers: https://bmuschko.com/blog/docker-integration-testing/
 
 ### NodeJS Http Client
 - Chai Assertion: https://www.chaijs.com/guide/styles/#expect
