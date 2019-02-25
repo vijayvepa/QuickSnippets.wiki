@@ -1,4 +1,9 @@
-### Docker Gradle
+### Docker 
+
+#### Dockerfile
+- Dockerfile Reference: https://docs.docker.com/engine/reference/builder/
+
+#### Docker Gradle
 - Sample: https://github.com/arun-gupta/docker-java-sample
 - Docker Gradle Plugin: https://bmuschko.github.io/gradle-docker-plugin/
 - Docker Spring Boot: https://bmuschko.com/blog/dockerized-spring-boot-app/
