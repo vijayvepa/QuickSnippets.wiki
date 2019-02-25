@@ -1,3 +1,10 @@
+## Docker 
+
+### Remove Image
+```sh
+docker rmi <image>
+```
+
 ### MySQL Run Script
 
 ```sh
