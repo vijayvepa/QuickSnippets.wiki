@@ -5,6 +5,15 @@
 docker rmi <image>
 ```
 
+### Build and Run
+```sh
+docker build -t foo . && docker run -it foo
+```
+
+reference: https://stackoverflow.com/questions/45141402/dockerfilebuild-and-run
+
+
+## MySQL
 ### MySQL Run Script
 
 ```sh
