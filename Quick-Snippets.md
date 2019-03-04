@@ -1,3 +1,28 @@
+## Git
+
+### Rebasing
+
+- Minimize Conflict Resolution
+Recommended: Make a different branch
+The _default non-destructive_ conflict resolution strategy:
+
+```
+git rebase cti -s recursive -X theirs
+```
+
+Reference: https://stackoverflow.com/a/16826016/474377
+
+### Undo git rebase
+
+```
+ git reset --hard ORIG_HEAD
+```
+
+Reference: https://stackoverflow.com/questions/134882/undoing-a-git-rebase
+
+
+
+
 ## Docker 
 
 ### Remove Image
