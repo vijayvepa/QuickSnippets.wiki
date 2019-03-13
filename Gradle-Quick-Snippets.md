@@ -142,3 +142,9 @@ test.afterTest { TestDescriptor td, TestResult tr ->
 
     }
 ```
+
+### Json Parsing
+
+```groovy
+new JsonSlurper().parseText(jsonAsText)
+```
