@@ -67,3 +67,78 @@ task unpackFiles(type: Copy) {
     into "${buildDir}/resources"
 }
 ```
+
+### String Split with All Delimiters	
+
+```groovy
+s.trim().split("[\\W]+") 
+```
+
+- https://stackoverflow.com/questions/5993779/use-string-split-with-multiple-delimiters
+
+### Groovy ConvertAll	
+
+```groovy
+List<Integer> testCaseNumbers = new ArrayList<>();
+report.testDetails.each {TestDetail t ->
+    t.testCaseNumbers.addAll(t.testCaseNumbers)
+}
+
+
+List<RallyTestCase> response = rallyProvider.getTestCases(testCaseNumbers.collect{x->x.toString()})
+
+
+//converts [1,2,3] -> ["1","2","3"]
+```
+
+
+### Run Specific Build	
+
+```sh
+gradlew -b <filenam> task
+```
+### Stop gradle build upon test fail	
+
+```groovy
+test.afterTest { TestDescriptor td, TestResult tr ->
+    if (tr.resultType == ResultType.FAILURE) {
+        throw new Exception("$td failed")
+    } 
+} 
+```
+
+- https://stackoverflow.com/questions/41786063/stop-gradle-build-when-a-unit-test-fails
+
+### Setup on System out	
+
+```java
+    private PrintStream sysOut;
+    private final ByteArrayOutputStream outContent = new ByteArrayOutputStream();
+
+
+    @Before
+    public void setUpStreams() {
+        sysOut = System.out;
+        PrintStream contentOutputStream = new PrintStream(outContent)
+        System.setOut( new PrintStream( new TeeOutputStream(sysOut, contentOutputStream)));
+
+    }
+
+    @After
+    public void revertStreams() {
+        System.setOut(sysOut);
+    }
+
+
+    @Test
+  
+    void test_(){
+
+
+        ...
+
+        Assert.assertTrue(outContent.toString().contains("<Message>"));
+
+
+    }
+```
