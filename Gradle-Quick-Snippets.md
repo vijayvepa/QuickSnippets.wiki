@@ -148,3 +148,16 @@ test.afterTest { TestDescriptor td, TestResult tr ->
 ```groovy
 new JsonSlurper().parseText(jsonAsText)
 ```
+
+### Pass parameters to Gradle Script
+
+```sh
+./gradlew myTask -PmyArg=hello
+```
+
+which can be used as 
+```groovy
+println "$project.myArg"
+```
+
+See https://stackoverflow.com/a/48370451/474377
