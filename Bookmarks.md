@@ -9,6 +9,7 @@
 - Docker Spring Boot: https://bmuschko.com/blog/dockerized-spring-boot-app/
 - Docker Compose: https://bmuschko.com/blog/gradle-docker-compose/
 - Integration Testing using Containers: https://bmuschko.com/blog/docker-integration-testing/
+- CURL Docker Example: https://www.digitalocean.com/community/tutorials/how-to-configure-a-continuous-integration-testing-environment-with-docker-and-docker-compose-on-ubuntu-14-04
 
 #### Cloud Foundry - Docker
 - Push Docker: https://docs.cloudfoundry.org/devguide/deploy-apps/push-docker.html#public
