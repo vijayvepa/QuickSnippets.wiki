@@ -212,3 +212,6 @@ npm install, npm start
 
 ### Buidscript Deps Inspection	
 - https://stackoverflow.com/questions/27779342/is-there-gradle-dependencies-task-for-buildscript-dependencies
+
+### Terraform
+- https://www.terraform.io/intro/index.html
