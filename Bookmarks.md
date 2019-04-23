@@ -1,3 +1,7 @@
+### Testing
+
+- Flaky Tests Approach: https://hackernoon.com/flaky-tests-a-war-that-never-ends-9aa32fdef359
+
 ### Docker 
 
 #### Dockerfile
